@@ -1,14 +1,4 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<HTML>
-<HEAD>
-<TITLE> New Document </TITLE>
-<META NAME="Generator" CONTENT="EditPlus">
-<META NAME="Author" CONTENT="">
-<META NAME="Keywords" CONTENT="">
-<META NAME="Description" CONTENT="">
-</HEAD>
 
-<BODY>
 【面试】
 【面试题】
 注.普通面试题是广度，搜索 BAT 面试题是广度 + 深度
@@ -269,7 +259,7 @@ VIEW,VIEW CONTROLLER --------VIEW MODEL ---- MODEL
 16. 墙之间的水坑能够装多少水 http://blog.jobbole.com/50705/     
 注：第二大 与最大是 关键。可以一次遍历，也可以分治。
 
-【盒子鱼英语】
+【heziyu 英语】
 1.常用设计模式以及应用场景
 http://www.mamicode.com/info-detail-599512.html	// iOS开发中常用的几种设计模式
 1. 代理模式 tableView delegate  2. 观察者模式 notification kvo  3. MVC 模式
@@ -327,5 +317,3 @@ http://blog.csdn.net/q199109106q/article/details/8614044	//  loadView、viewDidL
 
 12. 看过的经典图书？
 略
-</BODY>
-</HTML>
